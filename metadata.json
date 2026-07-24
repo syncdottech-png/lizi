@@ -1,0 +1,6 @@
+{
+  "name": "赛博粒子交互系统",
+  "description": "基于Three.js和Tailwind CSS的20万点云赛博粒子交互系统",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
